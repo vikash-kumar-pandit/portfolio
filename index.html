@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101513" />
+    <meta name="description" content="Vikash Kumar Pandit — Computer Science and Data Analytics student building projects in AI, software, and data." />
+    <meta property="og:title" content="Vikash Kumar Pandit — Developer Portfolio" />
+    <meta property="og:description" content="Projects in AI-powered applications, software, and data analysis." />
+    <meta property="og:type" content="website" />
+    <title>Vikash Kumar Pandit — Developer Portfolio</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="page-progress" aria-hidden="true"><span id="progress-bar"></span></div>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Vikash Kumar Pandit, home">
+        <span class="brand-mark">VK<span>.</span></span>
+        <span class="brand-name">Vikash Kumar Pandit</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#work">Projects</a>
+        <a href="#toolkit">Toolkit</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/></svg>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-controls="site-nav" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero section-wrap" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> Computer Science &amp; Data Analytics student <span class="eyebrow-divider">/</span> Bihar</p>
+          <h1 id="hero-title">Building useful things with <span class="text-gradient">code, data &amp; AI.</span></h1>
+          <p class="hero-lede">I'm Vikash — I enjoy turning ideas into practical software, exploring AI-powered products, and finding stories in data.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
+            <a class="button button-quiet" href="https://github.com/vikash-kumar-pandit" target="_blank" rel="noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-tags" aria-label="Areas of interest">
+            <span>Python</span><span>AI &amp; ML</span><span>Data analysis</span><span>Full-stack apps</span>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Decorative abstract illustration" role="img">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="art-core"><span>V</span><i></i></div>
+          <div class="art-card art-card-top"><span class="card-dot"></span> curious by default</div>
+          <div class="art-card art-card-bottom"><span class="code-mark">&lt;/&gt;</span><span>ideas → working software</span></div>
+          <div class="art-spark spark-one">✳</div><div class="art-spark spark-two">✦</div>
+        </div>
+        <a class="scroll-cue" href="#about"><span></span> Scroll to explore</a>
+      </section>
+
+      <section class="section-wrap about-section" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="eyebrow">A little about me</p>
+          <h2 id="about-title">Curiosity, meet <span class="text-gradient">craft.</span></h2>
+        </div>
+        <div class="about-grid">
+          <p class="about-lede">I'm a Computer Science and Data Analytics student from Bihar, India. I like working where software, intelligent tools, and real-world data meet.</p>
+          <div class="about-detail">
+            <p>My projects range from an AI-assisted video content platform to data-analysis notebooks and a citizen intelligence concept. I enjoy learning by building, documenting what I learn, and improving ideas one iteration at a time.</p>
+            <a class="text-link" href="https://github.com/vikash-kumar-pandit?tab=repositories" target="_blank" rel="noreferrer">Browse all repositories <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="value-strip">
+          <div><span class="value-index">01</span><span>Build with purpose</span></div>
+          <div><span class="value-index">02</span><span>Learn by making</span></div>
+          <div><span class="value-index">03</span><span>Keep it curious</span></div>
+        </div>
+      </section>
+
+      <section class="work-section" id="work" aria-labelledby="work-title">
+        <div class="section-wrap">
+          <div class="section-heading heading-row">
+            <div><p class="eyebrow">Selected work</p><h2 id="work-title">Projects with a <span class="text-gradient">purpose.</span></h2></div>
+            <p class="section-aside">A few things I've been exploring, from intelligent applications to data stories.</p>
+          </div>
+          <div class="project-filters" role="group" aria-label="Filter projects">
+            <button type="button" data-filter="all" aria-pressed="true">All work <span>04</span></button>
+            <button type="button" data-filter="ai" aria-pressed="false">AI &amp; apps</button>
+            <button type="button" data-filter="data" aria-pressed="false">Data</button>
+            <button type="button" data-filter="automation" aria-pressed="false">Automation</button>
+          </div>
+          <div class="project-grid" id="project-grid">
+            <article class="project-card project-featured" data-category="ai" data-number="01">
+              <div class="project-topline"><span class="project-type">AI · Full stack</span><a class="project-link" href="https://github.com/vikash-kumar-pandit/contentflow-ai" target="_blank" rel="noreferrer" aria-label="Open ContentFlow AI on GitHub">↗</a></div>
+              <h3>ContentFlow AI</h3>
+              <p>A platform that turns video into a collection of ready-to-use formats, with AI-assisted processing and live progress updates.</p>
+              <div class="project-tags"><span>Django</span><span>React</span><span>Celery</span><span>Whisper</span></div>
+              <div class="project-footer"><span>Video content processing</span><span class="project-arrow" aria-hidden="true">↗</span></div>
+            </article>
+            <article class="project-card" data-category="ai" data-number="02">
+              <div class="project-topline"><span class="project-type">AI · Product concept</span><a class="project-link" href="https://github.com/vikash-kumar-pandit/citizen-os" target="_blank" rel="noreferrer" aria-label="Open Citizen OS on GitHub">↗</a></div>
+              <h3>Citizen OS</h3>
+              <p>An AI-powered citizen intelligence platform concept, currently under development.</p>
+              <div class="project-tags"><span>Next.js</span><span>FastAPI</span><span>PostgreSQL</span></div>
+              <div class="project-footer"><span>Under development</span><span class="project-arrow" aria-hidden="true">↗</span></div>
+            </article>
+            <article class="project-card" data-category="data" data-number="03">
+              <div class="project-topline"><span class="project-type">Data · Analysis</span><a class="project-link" href="https://github.com/vikash-kumar-pandit/Superstore_data_analysis" target="_blank" rel="noreferrer" aria-label="Open Superstore Data Analysis on GitHub">↗</a></div>
+              <h3>Superstore Data Analysis</h3>
+              <p>Explores sales, profit, customer segments, and time trends through a data-cleaning and visualization workflow.</p>
+              <div class="project-tags"><span>Python</span><span>Pandas</span><span>Jupyter</span><span>Plotly</span></div>
+              <div class="project-footer"><span>Exploratory data analysis</span><span class="project-arrow" aria-hidden="true">↗</span></div>
+            </article>
+            <article class="project-card" data-category="automation" data-number="04">
+              <div class="project-topline"><span class="project-type">Data · Automation</span><a class="project-link" href="https://github.com/vikash-kumar-pandit/Real-Estate-Scrapping" target="_blank" rel="noreferrer" aria-label="Open Real Estate Scraping on GitHub">↗</a></div>
+              <h3>Real Estate Scraping</h3>
+              <p>A data-collection workflow for property listings, including price normalization and historical tracking.</p>
+              <div class="project-tags"><span>Python</span><span>BeautifulSoup</span><span>Pandas</span></div>
+              <div class="project-footer"><span>Listing data pipeline</span><span class="project-arrow" aria-hidden="true">↗</span></div>
+            </article>
+          </div>
+          <p class="filter-empty" id="filter-empty" hidden>No projects in this category yet.</p>
+          <div class="work-more"><a class="button button-outline" href="https://github.com/vikash-kumar-pandit?tab=repositories" target="_blank" rel="noreferrer">See everything on GitHub <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </section>
+
+      <section class="section-wrap toolkit-section" id="toolkit" aria-labelledby="toolkit-title">
+        <div class="section-heading"><p class="eyebrow">Tools I work with</p><h2 id="toolkit-title">My current <span class="text-gradient">toolkit.</span></h2></div>
+        <div class="toolkit-grid">
+          <article class="toolkit-card"><span class="toolkit-number">01</span><h3>Languages</h3><div class="tool-list"><span>Python</span><span>JavaScript</span></div></article>
+          <article class="toolkit-card"><span class="toolkit-number">02</span><h3>Application development</h3><div class="tool-list"><span>Django</span><span>React</span><span>Next.js</span><span>FastAPI</span></div></article>
+          <article class="toolkit-card"><span class="toolkit-number">03</span><h3>Data &amp; AI</h3><div class="tool-list"><span>Pandas</span><span>NumPy</span><span>Plotly</span><span>OpenCV</span><span>Whisper</span></div></article>
+          <article class="toolkit-card"><span class="toolkit-number">04</span><h3>Platforms &amp; tools</h3><div class="tool-list"><span>PostgreSQL</span><span>Redis</span><span>Docker</span><span>Jupyter</span></div></article>
+        </div>
+        <p class="toolkit-note">A snapshot of technologies used across my public projects — always learning something new.</p>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="section-wrap contact-inner">
+          <p class="eyebrow">Have something in mind?</p>
+          <h2 id="contact-title">Let's make an idea <span class="text-gradient">real.</span></h2>
+          <p>Want to talk about a project, share feedback, or explore an idea together? Find me on GitHub.</p>
+          <a class="button button-primary" href="https://github.com/vikash-kumar-pandit" target="_blank" rel="noreferrer">Connect on GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-wrap">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark">VK<span>.</span></span><span class="brand-name">Vikash Kumar Pandit</span></a>
+      <p>Designed and built with curiosity. <span>© <span id="year"></span></span></p>
+      <a class="footer-top" href="#home">Back to top ↑</a>
+    </footer>
+  </body>
+</html>
